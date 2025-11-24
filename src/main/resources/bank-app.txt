@@ -1,0 +1,10 @@
+/api/public/info доступно всем без логина
+/api/account/balance доступен только USER
+/api/admin/users для для роли ADMIN
+/api/admin/stats только для ADMIN
+
+select username, password, enabled from users where username = ?
+
+select username, authority from authorities where username = ?
+
+Authentication ---> SecurityContext
